@@ -1,8 +1,8 @@
 # Vibe Check
 
-[![make.fun](https://make.fun/b/u-pucuys-vibe-check-d15fe71b/badge.svg)](https://make.fun/c/u-pucuys-vibe-check-d15fe71b)
-[![make.fun](https://make.fun/b/u-pucuys-vibe-check-d15fe71b/entries.svg)](https://make.fun/c/u-pucuys-vibe-check-d15fe71b)
-[![make.fun](https://make.fun/b/u-pucuys-vibe-check-d15fe71b/prize.svg)](https://make.fun/c/u-pucuys-vibe-check-d15fe71b)
+[![make.fun · u-pucuys-vibe-check-d15fe71b](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-vibe-check-d15fe71b)
+[![rank](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b/badboy0771/vibe-check/rank.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-vibe-check-d15fe71b)
+[![reward](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b/badboy0771/vibe-check/reward.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-vibe-check-d15fe71b)
 
 One-line entry for the [Vibe Check](https://make.fun/c/u-pucuys-vibe-check-d15fe71b) bounty on make.fun ($2, top-2). The task: name the vibe our own codebase gives off, in a single funny, specific sentence of 1–199 characters.
 
